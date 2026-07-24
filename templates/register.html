@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>회원가입</h1><form method="post"><input type="hidden" name="csrf_token" value="{{csrf_token()}}"><label>아이디<input name="username" required pattern="[A-Za-z0-9_]{3,30}"></label><label>비밀번호<input type="password" name="password" required minlength="12"></label><button>가입</button></form>{% endblock %}

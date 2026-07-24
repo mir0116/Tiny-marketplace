@@ -1,0 +1,16 @@
+# 환경 변수 및 보안 키
+.env
+
+# 가상환경
+.venv/
+env/
+venv/
+
+# SQLite DB 및 데이터 파일
+instance/
+*.db
+*.sqlite3
+
+# Python 캐시
+__pycache__/
+*.py[cod]
